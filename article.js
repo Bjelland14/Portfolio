@@ -1,6 +1,9 @@
-const copyButton = document.querySelector(".copy-link");
+// Copy buttons: "Copy link" copies this article page,
+// buttons with data-copy-url copy that address instead (the live site)
+const copyButtons = document.querySelectorAll(".copy-link");
 const copyStatus = document.querySelector(".copy-status");
 
+// Fallback for browsers that block the Clipboard API
 function copyWithTextarea(text) {
   const textarea = document.createElement("textarea");
   textarea.value = text;
@@ -14,9 +17,10 @@ function copyWithTextarea(text) {
   return copied;
 }
 
-if (copyButton && copyStatus) {
-  copyButton.addEventListener("click", async () => {
-    const url = window.location.href;
+copyButtons.forEach((button) => {
+  button.addEventListener("click", async () => {
+    const url = button.dataset.copyUrl || window.location.href;
+    const what = button.dataset.copyUrl ? "Live site link" : "Link to this page";
     let copied = false;
 
     try {
@@ -26,12 +30,14 @@ if (copyButton && copyStatus) {
       copied = copyWithTextarea(url);
     }
 
+    if (!copyStatus) return;
+
     copyStatus.textContent = copied
-      ? "Link to this page copied"
+      ? `${what} copied`
       : "Could not copy the link. Copy it from the address bar.";
 
     setTimeout(() => {
       copyStatus.textContent = "";
     }, 3000);
   });
-}
+});
