@@ -551,7 +551,11 @@ footer p {
 }
 
 .article-head {
+  position: static;
+  z-index: auto;
   margin-bottom: 2rem;
+  background: none;
+  border-bottom: none;
 }
 
 .article-number {
