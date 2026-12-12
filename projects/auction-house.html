@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auction House – Lloyd Bjelland</title>
+  <meta name="description" content="A student auction platform built with TypeScript, Vite and Bootstrap.">
+  <link rel="icon" href="../assets/thumbnails/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/thumbnails/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header>
+  <nav aria-label="Main">
+    <a class="brand" href="../index.html" aria-label="Lloyd Bjelland, back to the home page">
+      <svg class="logo logo--small" viewBox="0 0 320 180" aria-hidden="true">
+        <g transform="translate(8 0)">
+          <path class="b-bracket" d="M58 40 C46 54 34 68 18 86 C32 102 44 116 60 134"/>
+          <path class="b-slash" d="M84 150 C92 112 100 76 110 34"/>
+          <g transform="translate(130 24)">
+            <path class="b-letter" d="M14 6 C13 46 15 92 14 132"/>
+            <path class="b-letter" d="M14 8 C54 2 70 22 58 46 C52 58 34 62 16 62"/>
+            <path class="b-letter" d="M16 62 C64 58 82 88 64 116 C54 132 34 134 14 130"/>
+          </g>
+          <path class="b-bracket" d="M236 40 C250 54 264 68 284 86 C268 102 254 116 238 134"/>
+        </g>
+      </svg>
+      <span>Lloyd Bjelland</span>
+    </a>
+
+    <ul>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#tools">Tools</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main" class="article-page">
+
+  <a class="back-link" href="../index.html#projects">← Back to projects</a>
+
+  <article>
+    <header class="article-head">
+      <span class="article-number" aria-hidden="true">#03</span>
+      <p class="article-kicker">Semester Project 2</p>
+      <h1>Auction House</h1>
+      <div class="article-share">
+        <button class="button copy-link" type="button">Copy link</button>
+        <span class="copy-status" role="status" aria-live="polite"></span>
+      </div>
+    </header>
+
+    <figure class="article-figure">
+      <img src="../assets/thumbnails/auction-house.webp" alt="The listings page of Auction House, with a search bar, category filters and listing cards" width="1200" height="750">
+      <figcaption>The listings page, shown here with demo listings.</figcaption>
+    </figure>
+
+    <div class="article-links">
+      <a class="button button--primary" href="https://auction-house-sp2-bjelland.netlify.app" target="_blank" rel="noopener noreferrer">Live site</a>
+      <a class="button" href="https://github.com/Bjelland14/Sp2#readme" target="_blank" rel="noopener noreferrer">README on GitHub</a>
+    </div>
+
+    <p class="project-result">AI usage documented in its own AI log</p>
+
+    <ul class="project-tech" aria-label="Built with"><li>TypeScript</li><li>Vite</li><li>Bootstrap</li><li>Noroff Auction API</li></ul>
+
+    <section class="period">
+      <h2><span class="period-label">Pregame</span> The goal</h2>
+      <p>Auction House was my semester project. The goal was to plan, design and build a complete auction site, from a Kanban board and roadmap to a Figma style guide and a finished, deployed application.</p>
+    </section>
+
+    <section class="period">
+      <h2><span class="period-label">Period 1</span> Building it</h2>
+      <p>Visitors can browse and search listings without logging in. Registered users can create listings with several images, edit and delete their own listings, place bids, and manage a profile with an avatar, a banner and their credits. I organised the code into folders for API calls, events, pages, UI and utilities.</p>
+    </section>
+
+    <section class="period">
+      <h2><span class="period-label">Period 2</span> Challenges</h2>
+      <p>Using TypeScript took a different mindset than plain JavaScript, because of the stricter typing and imports. It slowed me down at first, but over time it made the code better organised and easier to trust.</p>
+    </section>
+
+    <section class="period">
+      <h2><span class="period-label">Period 3</span> Improvements</h2>
+      <ul class="improvements">
+        <li>
+          <h3>Bootstrap Sass with theme variables</h3>
+          <p>I used to import Bootstrap&#x27;s compiled CSS and override its colours with extra rules and !important. I switched to Bootstrap&#x27;s Sass source and set my brand colours as variables, so they are defined in one place and used everywhere.</p>
+          <a href="https://github.com/Bjelland14/Sp2/commit/c75453c3df477b6277bddb6dd752bb8547af1072" target="_blank" rel="noopener noreferrer">See the commit on GitHub</a>
+        </li>
+        <li>
+          <h3>Consistent formatting</h3>
+          <p>I ran Prettier on all HTML, TypeScript and SCSS files, so the code is formatted the same way across the whole project.</p>
+          <a href="https://github.com/Bjelland14/Sp2/commit/ac2d1420c663488c3fc081b27eee747c40eba538" target="_blank" rel="noopener noreferrer">See the commit on GitHub</a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="period">
+      <h2><span class="period-label">Final score</span> What I learned</h2>
+      <p>This project taught me to plan a larger application and to write typed, well-structured code. Coming back to it later, I could see how much cleaner it gets when you work with a framework instead of against it.</p>
+    </section>
+  </article>
+
+</main>
+
+<footer>
+  <p>Designed and built by Lloyd Bjelland, 2026.</p>
+</footer>
+
+<script src="../article.js"></script>
+
+</body>
+</html>

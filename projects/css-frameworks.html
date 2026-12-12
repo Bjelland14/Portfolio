@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Frameworks – Social Media UI – Lloyd Bjelland</title>
+  <meta name="description" content="A responsive social media UI built with Bootstrap and a custom Sass theme.">
+  <link rel="icon" href="../assets/thumbnails/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/thumbnails/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header>
+  <nav aria-label="Main">
+    <a class="brand" href="../index.html" aria-label="Lloyd Bjelland, back to the home page">
+      <svg class="logo logo--small" viewBox="0 0 320 180" aria-hidden="true">
+        <g transform="translate(8 0)">
+          <path class="b-bracket" d="M58 40 C46 54 34 68 18 86 C32 102 44 116 60 134"/>
+          <path class="b-slash" d="M84 150 C92 112 100 76 110 34"/>
+          <g transform="translate(130 24)">
+            <path class="b-letter" d="M14 6 C13 46 15 92 14 132"/>
+            <path class="b-letter" d="M14 8 C54 2 70 22 58 46 C52 58 34 62 16 62"/>
+            <path class="b-letter" d="M16 62 C64 58 82 88 64 116 C54 132 34 134 14 130"/>
+          </g>
+          <path class="b-bracket" d="M236 40 C250 54 264 68 284 86 C268 102 254 116 238 134"/>
+        </g>
+      </svg>
+      <span>Lloyd Bjelland</span>
+    </a>
+
+    <ul>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#tools">Tools</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main" class="article-page">
+
+  <a class="back-link" href="../index.html#projects">← Back to projects</a>
+
+  <article>
+    <header class="article-head">
+      <span class="article-number" aria-hidden="true">#01</span>
+      <p class="article-kicker">Course assignment · CSS Frameworks</p>
+      <h1>CSS Frameworks – Social Media UI</h1>
+      <div class="article-share">
+        <button class="button copy-link" type="button">Copy link</button>
+        <span class="copy-status" role="status" aria-live="polite"></span>
+      </div>
+    </header>
+
+    <figure class="article-figure">
+      <img src="../assets/thumbnails/css-frameworks.webp" alt="The feed page of the Social Media UI, with search, sorting and post cards" width="1200" height="750">
+      <figcaption>The feed page with my custom light Bootstrap theme.</figcaption>
+    </figure>
+
+    <div class="article-links">
+      <a class="button button--primary" href="https://cssframeworks.vercel.app" target="_blank" rel="noopener noreferrer">Live site</a>
+      <a class="button" href="https://github.com/Bjelland14/CSS-Frameworks#readme" target="_blank" rel="noopener noreferrer">README on GitHub</a>
+    </div>
+
+    <p class="project-result">AI usage documented in its own AI log</p>
+
+    <ul class="project-tech" aria-label="Built with"><li>Bootstrap 5</li><li>Sass</li><li>HTML</li></ul>
+
+    <section class="period">
+      <h2><span class="period-label">Pregame</span> The goal</h2>
+      <p>The goal was to build a responsive social media interface with a CSS framework. I chose Bootstrap and started the project from scratch, so I could focus on the framework and responsive design without mixing in code from earlier assignments.</p>
+    </section>
+
+    <section class="period">
+      <h2><span class="period-label">Period 1</span> Building it</h2>
+      <p>The site has a login page, a feed with search, sorting and posts, and a profile page with an avatar, follower counts and the user&#x27;s posts. I used Bootstrap&#x27;s grid, cards, forms and navbar, and Sass to compile Bootstrap together with my own styles.</p>
+    </section>
+
+    <section class="period">
+      <h2><span class="period-label">Period 2</span> Challenges</h2>
+      <p>The trickiest part was making the site feel like a real app and not just a set of pages. The navigation showed the same links everywhere, whether you were logged in or not, and the default dark theme looked unfinished. I also learned that the right way to change Bootstrap&#x27;s look is through its Sass variables, not by overriding it afterwards.</p>
+    </section>
+
+    <section class="period">
+      <h2><span class="period-label">Period 3</span> Improvements</h2>
+      <ul class="improvements">
+        <li>
+          <h3>Navigation that matches the user</h3>
+          <p>The login page now only shows the logo, while the feed and profile pages show Feed, Profile and Log out. The current page is marked for screen readers.</p>
+          <a href="https://github.com/Bjelland14/CSS-Frameworks/commit/c9d3a0d31b7c6e81664c5d9f3c6522b38ee66764" target="_blank" rel="noopener noreferrer">See the commit on GitHub</a>
+        </li>
+        <li>
+          <h3>Custom Bootstrap theme</h3>
+          <p>I replaced the default dark theme with a light theme by setting Bootstrap&#x27;s Sass variables before importing it, and added clear focus outlines for keyboard users.</p>
+          <a href="https://github.com/Bjelland14/CSS-Frameworks/commit/56e6f1377e5f32d4cf56471e4e570a12ecd0d35c" target="_blank" rel="noopener noreferrer">See the commit on GitHub</a>
+        </li>
+        <li>
+          <h3>A working live site</h3>
+          <p>By reading the build logs, I found that node_modules had been committed and blocked the build on Vercel. I removed it and loaded Bootstrap&#x27;s JavaScript from a CDN, so the site is now live.</p>
+          <a href="https://github.com/Bjelland14/CSS-Frameworks/commit/b6672677d3917e408fa3e11e7343d358cc84155c" target="_blank" rel="noopener noreferrer">See the commit on GitHub</a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="period">
+      <h2><span class="period-label">Final score</span> What I learned</h2>
+      <p>I learned to customise a CSS framework properly, to think about the user flow and not only the layout, and to read build logs when a deployment fails.</p>
+    </section>
+  </article>
+
+</main>
+
+<footer>
+  <p>Designed and built by Lloyd Bjelland, 2026.</p>
+</footer>
+
+<script src="../article.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Shop – Lloyd Bjelland</title>
+  <meta name="description" content="An online shop built with React and TypeScript on the Noroff Online Shop API.">
+  <link rel="icon" href="../assets/thumbnails/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/thumbnails/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header>
+  <nav aria-label="Main">
+    <a class="brand" href="../index.html" aria-label="Lloyd Bjelland, back to the home page">
+      <svg class="logo logo--small" viewBox="0 0 320 180" aria-hidden="true">
+        <g transform="translate(8 0)">
+          <path class="b-bracket" d="M58 40 C46 54 34 68 18 86 C32 102 44 116 60 134"/>
+          <path class="b-slash" d="M84 150 C92 112 100 76 110 34"/>
+          <g transform="translate(130 24)">
+            <path class="b-letter" d="M14 6 C13 46 15 92 14 132"/>
+            <path class="b-letter" d="M14 8 C54 2 70 22 58 46 C52 58 34 62 16 62"/>
+            <path class="b-letter" d="M16 62 C64 58 82 88 64 116 C54 132 34 134 14 130"/>
+          </g>
+          <path class="b-bracket" d="M236 40 C250 54 264 68 284 86 C268 102 254 116 238 134"/>
+        </g>
+      </svg>
+      <span>Lloyd Bjelland</span>
+    </a>
+
+    <ul>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#tools">Tools</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main" class="article-page">
+
+  <a class="back-link" href="../index.html#projects">← Back to projects</a>
+
+  <article>
+    <header class="article-head">
+      <span class="article-number" aria-hidden="true">#02</span>
+      <p class="article-kicker">Course assignment · JavaScript Frameworks</p>
+      <h1>Online Shop</h1>
+      <div class="article-share">
+        <button class="button copy-link" type="button">Copy link</button>
+        <span class="copy-status" role="status" aria-live="polite"></span>
+      </div>
+    </header>
+
+    <figure class="article-figure">
+      <img src="../assets/thumbnails/online-shop.webp" alt="The product list of the Online Shop, with search, sorting and discount badges" width="1200" height="750">
+      <figcaption>The product list with search, sorting and discount badges.</figcaption>
+    </figure>
+
+    <div class="article-links">
+      <a class="button button--primary" href="https://js-frameworks-ca-lloyd.netlify.app" target="_blank" rel="noopener noreferrer">Live site</a>
+      <a class="button" href="https://github.com/Bjelland14/js-frameworks-ca#readme" target="_blank" rel="noopener noreferrer">README on GitHub</a>
+    </div>
+
+    <p class="project-result">AI usage documented in its own AI log</p>
+
+    <ul class="project-tech" aria-label="Built with"><li>React</li><li>TypeScript</li><li>Vite</li><li>React Router</li></ul>
+
+    <section class="period">
+      <h2><span class="period-label">Pregame</span> The goal</h2>
+      <p>This was my first project with React. The goal was to build a complete online shop on the Noroff Online Shop API that is simple, responsive and easy to use. I wanted even my grandmother, who is over 90, to find her way around.</p>
+    </section>
+
+    <section class="period">
+      <h2><span class="period-label">Period 1</span> Building it</h2>
+      <p>I built the shop with React, TypeScript and Vite, with React Router for the pages. It has product browsing, search and sorting, a product page, a cart with quantities and totals, checkout, and a contact form with validation. The cart is shared across the app with React Context, and every page shows loading and error states.</p>
+    </section>
+
+    <section class="period">
+      <h2><span class="period-label">Period 2</span> Challenges</h2>
+      <p>At first, the cart only added one item, even when the user chose a higher quantity. I traced it to my Cart Context and updated the context and the provider, so the selected quantity is passed through correctly. Solving it taught me how shared state works in React.</p>
+    </section>
+
+    <section class="period">
+      <h2><span class="period-label">Period 3</span> Improvements</h2>
+      <ul class="improvements">
+        <li>
+          <h3>A cart that remembers</h3>
+          <p>The cart used to disappear when the page was refreshed. It is now saved in localStorage, and it falls back to an empty cart if the saved data is missing or invalid.</p>
+          <a href="https://github.com/Bjelland14/js-frameworks-ca/commit/0fb1ebe46e2db511bb9b0cca3860308f62b9e83e" target="_blank" rel="noopener noreferrer">See the commit on GitHub</a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="period">
+      <h2><span class="period-label">Final score</span> What I learned</h2>
+      <p>I became comfortable building a complete React application, from routing and API calls to shared state. I also learned that small details, like keeping the cart after a refresh, make a big difference to how professional a project feels.</p>
+    </section>
+  </article>
+
+</main>
+
+<footer>
+  <p>Designed and built by Lloyd Bjelland, 2026.</p>
+</footer>
+
+<script src="../article.js"></script>
+
+</body>
+</html>
