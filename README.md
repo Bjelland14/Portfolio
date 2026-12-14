@@ -54,7 +54,7 @@ index.html
 style.css
 script.js
 assets/
-  LloydEdwardBjellandCV.pdf
+  LloydEBjellandCV.pdf
   thumbnails/
     favicon.png
     apple-touch-icon.png
