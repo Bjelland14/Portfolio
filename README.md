@@ -1,8 +1,10 @@
 # Portfolio
 
-My personal portfolio website, showcasing selected projects from my Frontend Development studies at Noroff.
+My personal portfolio website, showcasing three projects from my Frontend Development studies at Noroff. Built for the Portfolio 2 course assignment.
 
 **Live site:** https://lloydbjellandportfolio.netlify.app/
+
+![The Projects section of the portfolio, with three teaser cards styled like hockey trading cards](assets/thumbnails/portfolio-screenshot.webp)
 
 ## About
 
@@ -10,9 +12,14 @@ I'm a developer with a background in working with people, building solutions tha
 
 ## Features
 
-- Responsive layout for desktop and mobile
+- Multipage site: a home page with teaser cards and one article page per project
+- Teaser cards styled like hockey trading cards, with jersey numbers, tech tags and a "Read more" link
+- Article pages structured like a match report, from "Pregame" (the goal) to "Final score" (what I learned)
+- Each article page has a captioned screenshot, links to the live site and README (opening in a new tab), and buttons to copy the page link and the live site link
+- Projects rendered from a JavaScript array, so adding or changing a project only takes one edit
+- Ice hockey theme: rink colours, and red and blue lines between sections
 - Hand-drawn `<B/>` logo with a drawing animation on page load
-- Projects rendered from a JavaScript array
+- Responsive layout for desktop and mobile
 - Download CV button
 - Accessibility: skip link, visible keyboard focus, alt text and reduced motion support
 
@@ -26,24 +33,27 @@ I'm a developer with a background in working with people, building solutions tha
 
 ## Projects
 
-### FlavorCraft
+### #01 CSS Frameworks – Social Media UI
 
-Recipe app built in an agency-style team for a fictional client. I was scrum master and responsible for SEO and analytics.
+A responsive social media UI built with Bootstrap, with a custom Sass theme and login, feed and profile pages.
 
-- **Repository:** https://github.com/Bjelland14/flavorcraft-agency-2
-- **Live site:** https://flavorcraft-team-beta.netlify.app/
+- **Article:** https://lloydbjellandportfolio.netlify.app/projects/css-frameworks.html
+- **Repository:** https://github.com/Bjelland14/CSS-Frameworks
+- **Live site:** https://cssframeworks.vercel.app/
 
-### Online Shop
+### #02 JavaScript Frameworks – Online Shop
 
-Online shop built with React and TypeScript, with search, sorting, a cart, checkout and a validated contact form.
+An online shop built with React and TypeScript, with search, sorting, a cart that remembers items, and checkout.
 
+- **Article:** https://lloydbjellandportfolio.netlify.app/projects/online-shop.html
 - **Repository:** https://github.com/Bjelland14/js-frameworks-ca
 - **Live site:** https://js-frameworks-ca-lloyd.netlify.app/
 
-### Auction House
+### #03 Semester Project 2 – Auction House
 
-Responsive auction platform built with TypeScript, Vite and Bootstrap, with login, listings, bidding and profiles.
+A student auction platform built with TypeScript and Bootstrap, where users create listings and place bids.
 
+- **Article:** https://lloydbjellandportfolio.netlify.app/projects/auction-house.html
 - **Repository:** https://github.com/Bjelland14/Sp2
 - **Live site:** https://auction-house-sp2-bjelland.netlify.app/
 
@@ -53,24 +63,30 @@ Responsive auction platform built with TypeScript, Vite and Bootstrap, with logi
 index.html
 style.css
 script.js
+article.js
+projects/
+  css-frameworks.html
+  online-shop.html
+  auction-house.html
 assets/
   LloydEBjellandCV.pdf
   thumbnails/
     favicon.png
     apple-touch-icon.png
     profile.jpg
-    flavorcraft.jpeg
-    js-frameworks.png
-    auction.jpg
+    portfolio-screenshot.webp
+    css-frameworks.webp
+    online-shop.webp
+    auction-house.webp
 ```
 
 ## Running Locally
 
 1. Clone the repository:
 
-```
+   ```
    git clone https://github.com/Bjelland14/Portfolio
-```
+   ```
 
 2. Open the project folder in VS Code.
 3. Open `index.html` with Live Server, or directly in your browser.
